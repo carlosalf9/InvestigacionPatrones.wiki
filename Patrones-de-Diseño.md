@@ -136,7 +136,7 @@ Para crear un objeto de producto concreto en particular, el cliente puede tener 
 
 Termina con una gran cantidad de archivos pequeños, es decir, desorden de archivos.
 
-**Referencias:**
+**Referencia:**
 
 [1]. “The Factory Method Pattern and Its Implementation in Python – Real Python.” https://realpython.com/factory-method-python/ (accessed Feb. 11, 2021).
  
@@ -393,6 +393,9 @@ if __name__ == "__main__":
 
 **Type-System of Language: **Como no está permitido utilizar el type-system del lenguaje de programación, nuestro programa debe depender de las verificaciones en tiempo de ejecución para aplicar las restricciones.
 
+**Referencia **
+
+[1]. “Structural Design Patterns in Python.” https://stackabuse.com/structural-design-patterns-in-python/ (accessed Feb. 12, 2021).
 
 
 ## Patron de Creación Protoype en Php.
