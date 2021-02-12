@@ -582,9 +582,25 @@ El siguiente diagrama puede ayudarnos a comprender la estructura del código y l
 
 ![](https://phpenthusiast.com/theme/assets/images/blog/decorator-pattern-implemented.png)
 
+**Ventajas**
+Más flexibilidad que la herencia estática.
+
+Evita que las clases de arriba de la jerarquía estén repletas de funcionalidades. En vez de definir una clase compleja que trata de dar cabida a todas ellas, la funcionalidad se logra añadiendo decoradores a una clase simple.
 
 
-## Patron de Comportamiento Observador
+**Desventajas**
+
+Un decorador y sus componentes no son idénticos, desde el punto de vista de la identidad de objetos, desde el punto de vista del programador o del cliente si que se podrían considerar iguales.
+
+Muchos objetos pequeños. El sistema puede ser más difícil de aprender y de depurar.
+
+
+Referencia:
+[1] C. A. Pereira-Vásquez, C. L. Vidal-Silva, and M. A. Morris, “Comparación de uso del patrón de diseño decorator y la programación orientada a aspectos en .NET para modularizar incumbencias cruzadas,” Inf. Tecnol., vol. 28, no. 5, pp. 37–44, 2017, doi: 10.4067/S0718-07642017000500006.
+
+
+
+## Patron de Comportamiento Observador en Php
 
 El patrón de observador es un patrón de diseño de software en el que un objeto, llamado sujeto, mantiene una lista de sus dependientes, llamados observadores, y les notifica automáticamente de cualquier cambio de estado, generalmente llamando a uno de sus métodos. Se utiliza principalmente para implementar sistemas de manejo de eventos distribuidos. El patrón Observer también es una parte clave en el patrón arquitectónico conocido modelo-vista-controlador
 
@@ -824,6 +840,16 @@ class IncrementCommentCount implements SplObserver
     }
 }
 
+
+**Ventajas**
+
+La principal ventaja es que proporciona un diseño ligeramente acoplado entre los objetos que interactúan. Esto quiere decir que los objetos no conocen mucho del otro.
+ El observado sólo conoce la interfaz que implementan los observadores, para agregar o quitar observadores no hay que modificar al observado y ambas clases pueden utilizarse de manera independiente (observado y observador).
+
+**Desventajas**
+
+ La fuga de memoria es gran y capaz que única desventaja. Esto se debe a que para agregar o quitar observadores se tiene que hacer de manera explícita.
+ Aunque no se utilicen más los observadores sigue quedando la referencia para notificarlo y esto hace que el recolector de basura no lo elimine.
 
 **Referencia **
 
