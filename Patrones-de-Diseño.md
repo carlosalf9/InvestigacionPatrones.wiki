@@ -126,7 +126,7 @@ if __name__ == "__main__":
 
 **Ventajas de utilizar el método de fábrica:**
 
-Se pueded agregar fácilmente los nuevos tipos de productos sin alterar el código de cliente existente.
+Se puede agregar fácilmente los nuevos tipos de productos sin alterar el código de cliente existente.
 
 Generalmente, se evita el acoplamiento estrecho entre los productos y las clases y objetos del creador.
 
@@ -134,7 +134,7 @@ Generalmente, se evita el acoplamiento estrecho entre los productos y las clases
 
 Para crear un objeto de producto concreto en particular, el cliente puede tener que subclasificar la clase de creador.
 
-Termina con una gran cantidad de archivos pequeños, es decir, desorden de archivos.
+Terminando con una gran cantidad de archivos pequeños, es decir, desorden de archivos.
 
 **Referencia:**
 
