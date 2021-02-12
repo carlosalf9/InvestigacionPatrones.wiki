@@ -7,56 +7,8 @@ El método de fábrica es un patrón de diseño de creación que permite que una
 
 **EJEMPLO:**
 
-Supongamos que hemos creado una aplicación cuyo objetivo principal es traducir un idioma a otro y actualmente nuestra aplicación solo funciona con 10 idiomas. Ahora nuestra aplicación se ha vuelto muy popular entre la gente, pero la demanda ha crecido repentinamente para incluir 5 idiomas más.
-Por lo tanto los desarrolladores tienen que cambiar todo el código porque ahora la mayor parte del código está acoplado solo con los lenguajes existentes y es por eso que los desarrolladores tienen que hacer cambios en todo el código base, lo cual es realmente una tarea difícil de hacer.
-
-class FrenchLocalizer: 
-  
-    """ simplemente devuelve la versión francesa """
-  
-    def __init__(self): 
-  
-        self.translations = {"car": "voiture", "bike": "bicyclette", 
-                             "cycle":"cyclette"} 
-  
-    def localize(self, message): 
-  
-        """cambia el mensaje usando traducciones"""
-        return self.translations.get(msg, msg) 
-  
-class SpanishLocalizer: 
-    """it simply returns the spanish version"""
-  
-    def __init__(self): 
-  
-        self.translations = {"car": "coche", "bike": "bicicleta", 
-                             "cycle":"ciclo"} 
-  
-    def localize(self, msg): 
-  
-        """change the message using translations"""
-        return self.translations.get(msg, msg) 
-  
-class EnglishLocalizer: 
-    """Simplemente devuelva el mismo mensaje"""
-  
-    def localize(self, msg): 
-        return msg 
-  
-if __name__ == "__main__": 
-  
-    # método principal para llamar a otros 
-    f = FrenchLocalizer() 
-    e = EnglishLocalizer() 
-    s = SpanishLocalizer() 
-  
-    # lista de cadenas
-    message = ["car", "bike", "cycle"] 
-  
-    for msg in message: 
-        print(f.localize(msg)) 
-        print(e.localize(msg)) 
-        print(s.localize(msg)) 
+Supongamos que hemos creado una aplicación cuyo objetivo principal es traducir un idioma a otro y actualmente nuestra aplicación solo funciona con 3 idiomas. Ahora nuestra aplicación se ha vuelto muy popular entre la gente, pero la demanda ha crecido repentinamente para incluir más idiomas.
+Por lo tanto como  desarrolladores tenemos que cambiar todo el código porque  la mayor parte del código está acoplado solo con los lenguajes existentes y es por eso que los tenemos que hacer cambios en todo el código base, lo cual es realmente una tarea difícil de hacer.
 
 
 **SOLUCIÓN:**
