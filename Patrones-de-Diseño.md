@@ -266,6 +266,10 @@ if __name__ == "__main__":
 2. **Adaptabilidad**: La mayoría de las veces, requerimos muchas adaptaciones con la cadena adaptee para alcanzar la compatibilidad que queremos.
 
 
+**Referencia **
+
+[1]. “Structural Design Patterns in Python.” https://stackabuse.com/structural-design-patterns-in-python/ (accessed Feb. 12, 2021).
+
 # Patrones Estructurales "Composite" en Python
 
 El método compuesto es un patrón de diseño estructural que describe un grupo de objetos que se trata de la misma manera que una única instancia del mismo tipo de objetos. El propósito del método compuesto es componer objetos en estructuras de tipo árbol para representar las jerarquías completas y parciales.
@@ -395,7 +399,7 @@ if __name__ == "__main__":
 
 **Referencia **
 
-[1]. “Structural Design Patterns in Python.” https://stackabuse.com/structural-design-patterns-in-python/ (accessed Feb. 12, 2021).
+[1]. “Patrones de diseño en Python.” https://refactoring.guru/es/design-patterns/python (accessed Feb. 12, 2021)
 
 
 ## Patron de Creación Protoype en Php.
@@ -450,6 +454,26 @@ La clase concreta Personas una extensión de la CloneMeclase abstracta. En el ej
 
 ![](https://learning.oreilly.com/library/view/learning-php-design/9781449344900/httpatomoreillycomsourceoreillyimages1529745.png.jpg)
 
+
+**Ventaja del patrón de prototipo**
+
+Las principales ventajas del patrón prototipo son las siguientes:
+Reduce la necesidad de subclasificación.
+Oculta las complejidades de la creación de objetos.
+Los clientes pueden obtener nuevos objetos sin saber qué tipo de objeto será.
+Le permite agregar o eliminar objetos en tiempo de ejecución.
+
+**Uso de patrón de prototipo**
+
+Cuando se crean instancias de las clases en tiempo de ejecución.
+Cuando el costo de crear un objeto es caro o complicado.
+Cuando desee mantener el número de clases en una aplicación como mínimo.
+Cuando la aplicación cliente necesita desconocer la creación y representación de objetos.
+
+
+
+Refererencia:
+[1]. “Prototype Pattern In PHP.” http://welllin.net/ori/ (accessed Feb. 12, 2021)
 
 ## Patron Estructural Decorator en Php.
 
